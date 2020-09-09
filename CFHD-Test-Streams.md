@@ -1,6 +1,6 @@
 This is a version of the list in the Word file attached to [#9](https://github.com/cta-wave/Test-Content-Generation/issues/9).
 
-The content options are all taken verbatim from the AVC section of the WAVE device playback capabilities spec.
+The content options are all taken verbatim from the CFHD section of the WAVE device playback capabilities spec.
 
 It is built up as follows;
 
