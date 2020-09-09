@@ -32,4 +32,4 @@ This is a straw-man proposal to provoke reaction. All values are arbitrary and s
 |13|as 1|as 1|as 1|as 1|as 1|as 1|1024x576|as 1|1600000|as 1|
 |14|as 1|as 1|as 1|as 1|as 1|as 1|768x432|as 1|1000000|as 1|
 |15|as 1|as 1|as 1|as 1|as 1|as 1|512x288|as 1|512000|as 1|
-|15|as 1|as 1|as 1|as 1|as 1|as 1|512x288|half of 1|512000|as 1|
+|16|as 1|as 1|as 1|as 1|as 1|as 1|512x288|half of 1|512000|as 1|
