@@ -26,7 +26,7 @@ The legend is as follows
   * other
 
 
-| number | base stream | TrackEncryptionBox | SampleEncryptionBox | Sample Auxiliary Information | SampleAuxiliaryInformationSizesBox | Per_Sample_IV_Size | pssh | key storage| clear samples | DRM |
+|number|base stream|TrackEncryptionBox|SampleEncryptionBox|Sample Auxiliary Information|SampleAuxiliaryInformationSizesBox|Per_Sample_IV_Size|pssh|key storage|clear samples|DRM|
 |----------|:-------------:|------:|-------|------|-----|-----|-----|-----|----|
 |1|CFHD#1|v1|present|present|non-zero|Option 1|no keys stored|no indication|test| 
 |2|as 1|v0|as 1|as 1|as 1|as 1|as 1|as 1|as 1|as 1|
