@@ -26,14 +26,14 @@ The legend is as follows
   * other
 
 
-|number|base stream|TrackEncryptionBox|SampleEncryptionBox|Sample Auxiliary Information|SampleAuxiliaryInformationSizesBox|Per_Sample_IV_Size|pssh|key storage|clear samples|DRM|
-|----------|:-------------:|------:|-------|------|-----|-----|-----|-----|----|
-|1|CFHD#1|v1|present|present|non-zero|Option 1|no keys stored|no indication|test| 
-|2|as 1|v0|as 1|as 1|as 1|as 1|as 1|as 1|as 1|as 1|
-|3|as 1|as 2|as 1|as 1|as 1|as 1|as 1|as 1|as 1|as 1|
-|4|as 1|as 1|as 2|as 1|as 1|as 1|as 1|as 1|as 1|as 1|
-|5|as 1|as 1|as 3|as 1|as 1|as 1|as 1|as 1|as 1|as 1|
-|6|as 1|as 1|as 1|as 2|as 1|as 1|as 1|as 1|as 1|as 1|
-|7|as 1|as 1|as 1|as 1|as 2|as 1|as 1|as 1|as 1|as 1|
-|8|as 1|as 1|as 1|as 1|as 1|as 2|as 1|as 1|as 1|as 1|
-|9|as 1|as 1|as 1|as 1|as 1|as 3|as 1|as 1|as 1|as 1|
+| number | base stream | TrackEncryptionBox | SampleEncryptionBox | Sample Auxiliary Information | SampleAuxiliaryInformationSizesBox | Per_Sample_IV_Size | pssh | key storage | clear samples | DRM |
+|----------|:-------------:|------:|-------|------|-----|-----|-----|-----|----|----|
+|1|CFHD1|v1|present|present|present|non-zero|Option 1|no keys stored|no indication|test| 
+|2|as 1|v0|as 1|as 1|as 1|as 1|as 1|as 1|as 1|as 1|as 1|
+|3|as 1|as 2|as 1|as 1|as 1|as 1|as 1|as 1|as 1|as 1|as 1|
+|4|as 1|as 1|as 2|as 1|as 1|as 1|as 1|as 1|as 1|as 1|as 1|
+|5|as 1|as 1|as 3|as 1|as 1|as 1|as 1|as 1|as 1|as 1|as 1|
+|6|as 1|as 1|as 1|as 2|as 1|as 1|as 1|as 1|as 1|as 1|as 1|
+|7|as 1|as 1|as 1|as 1|as 2|as 1|as 1|as 1|as 1|as 1|as 1|
+|8|as 1|as 1|as 1|as 1|as 1|as 2|as 1|as 1|as 1|as 1|as 1|
+|9|as 1|as 1|as 1|as 1|as 1|as 3|as 1|as 1|as 1|as 1|as 1|
