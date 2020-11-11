@@ -39,3 +39,4 @@ The legend is as follows
 |--------|:---------:|:-----:|------|-------|----------|-------|-------|----------|----|----|--------|----|
 |1|tbd|cmfc|v0|present|trun|absent|AAC-LC|48000|absent|absent|2000|1 chunk | 
 |2|as 1|cmf2|v1|absent|tfhd|absent|AAC-LC|48000|absent|absent|2000|1 chunk | 
+|x|tbd|cmf2|v1|test|tfhd|absent|HE-AAC|48000|absent|absent|2000|1 chunk | 
