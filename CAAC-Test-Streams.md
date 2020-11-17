@@ -7,18 +7,17 @@ The legend is as follows
 * structural brand: cmfc or cmf2
 * trun: 7.5.17	Track Run Box ('trun') v0 or v1
 * elst: 7.5.13	Edit List Box ('elst')
-  * absent with v1
-  * present with v0 and in brackets the time in ms 
 * defaults_ default_sample_flags, sample_flags and first_sample_flags set 
   * TrackFragmentHeaderBox
-  * TrackRunBox: 
+  * TrackRunBox
+  * _Needs checking_
 * emsg: 7.4.5	Event Message Box ('emsg')
   * absent
   * present
-* Codecs:
-  * MPEG-4 AAC-LC
+* Profiles:
+  * AAC-LC
+  * HE-AAC
   * HE-AACv2
-  * others(?)
 * Sampling frequency in kHz
 * dynamic range/loudness control
   * absent
@@ -39,5 +38,5 @@ The legend is as follows
 |--------|:---------:|:-----:|------|-------|----------|-------|-------|----------|----|----|--------|----|
 |1|tbd|cmfc|v0|present|trun|absent|AAC-LC|48000|absent|absent|2000|1 chunk | 
 |2|as 1|cmf2|v1|absent|tfhd|absent|AAC-LC|48000|absent|absent|2000|1 chunk | 
-|x|tbd|cmf2|v1|present|tfhd|absent|HE-AAC|48000|present|present|2000|1 chunk |
+|test|tbd|cmf2|v1|present|tfhd|absent|HE-AAC|48000|present|present|2000|1 chunk |
 
