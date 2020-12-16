@@ -1,4 +1,4 @@
-# CFHD Test Streams
+**This information is outdated. The latest information is here: https://github.com/cta-wave/Test-Content-Generation/blob/master/Instructions/cfhd.md**
 
 This is a version of the list in the Word file attached to [#9](https://github.com/cta-wave/Test-Content-Generation/issues/9).
 
