@@ -1,4 +1,5 @@
-# CENC Test Streams
+**This information is outdated. The latest information is here: https://github.com/cta-wave/Test-Content-Generation/blob/master/Instructions/cenc.md**
+
 
 This is a version of the list in the [Word file documenting content options](https://1drv.ms/w/s!AiNJEPgowJnWgqozHN_loWOUe9t51A?e=Q08VH9) for encrypted content.
 
